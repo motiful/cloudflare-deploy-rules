@@ -1,0 +1,9 @@
+description: "Hard constraints for Cloudflare deployment — MUST use API Token (not wrangler OAuth), MUST bypass proxy on API calls, account ID extraction from zone info. Activates on wrangler, api.cloudflare.com, CLOUDFLARE_* env."
+topics:
+  - agent-skills
+  - rule-skill
+  - rules-as-skills
+  - cloudflare
+  - wrangler
+  - deployment
+  - claude-code
